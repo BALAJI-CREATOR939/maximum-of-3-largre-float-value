@@ -1,0 +1,17 @@
+#include<stdio.h>
+double maximum_of_3_numbers(double a,double b,double c){
+    if(a>b&a>c){
+        return a;
+    }
+    if(b>a&b>c){
+        return b;
+    }
+    else{
+        return c;
+    }
+}
+int main(){
+    double result = maximum_of_3_numbers(12345,98765,45678);
+    printf("%lf",result);
+    return 0;
+}
